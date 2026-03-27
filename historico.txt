@@ -1,0 +1,51 @@
+c310c26 Terceira Mod
+6f83157 Segunda Mod
+2789b6b Primeira Mod
+1d5dd62 Adicionar ficheiro index
+6f0924d Adicionar ficheiro readme
+commit 2789b6bd13780fa26cc47178a7d4d603f6effd3e
+Author: Bernardo Cruz <alunoesgts@Si2_03.ESG.IPSantarem.local>
+Date:   Fri Mar 27 16:12:13 2026 +0000
+
+    Primeira Mod
+
+diff --git a/index.html b/index.html
+index ac19148..2a95e69 100644
+--- a/index.html
++++ b/index.html
+@@ -7,5 +7,6 @@
+  <h1>Exercicio1</h1>
+  <p>Sou estudante de
+ Engenharia de Software.</p>
++<p>primeira mod</p>
+ </body>
+ </html>
+
+commit 6f83157b611d41626ba531fc6cdee5acf3a5ffe1
+Author: Bernardo Cruz <alunoesgts@Si2_03.ESG.IPSantarem.local>
+Date:   Fri Mar 27 16:12:59 2026 +0000
+
+    Segunda Mod
+
+diff --git a/index.html b/index.html
+index 2a95e69..737d1a1 100644
+--- a/index.html
++++ b/index.html
+@@ -8,5 +8,6 @@
+  <p>Sou estudante de
+ Engenharia de Software.</p>
+ <p>primeira mod</p>
++<p>Segunda mod</p>
+ </body>
+ </html>
+diff --git a/index.html b/index.html
+index 2a95e69..737d1a1 100644
+--- a/index.html
++++ b/index.html
+@@ -8,5 +8,6 @@
+  <p>Sou estudante de
+ Engenharia de Software.</p>
+ <p>primeira mod</p>
++<p>Segunda mod</p>
+ </body>
+ </html>
